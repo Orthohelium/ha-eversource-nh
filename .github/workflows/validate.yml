@@ -1,0 +1,34 @@
+name: Validate
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hassfest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: home-assistant/actions/hassfest@master
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: integration
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install pytest-homeassistant-custom-component
+      # The test plugin does not pin this, and newer releases can break it.
+      - run: >-
+          pip install "$(python -c 'import homeassistant, pathlib;
+          print(next(line for line in
+          (pathlib.Path(homeassistant.__file__).parent / "package_constraints.txt").read_text().splitlines()
+          if line.startswith("habluetooth==")))')"
+      - run: pytest

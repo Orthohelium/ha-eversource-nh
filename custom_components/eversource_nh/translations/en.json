@@ -1,0 +1,116 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Eversource NH Electric Rates",
+        "description": "These settings are for residential Rate R, Eversource's standard flat rate.",
+        "data": {
+          "supplier": "Who supplies your electricity?",
+          "custom_supply_rate": "Supply rate (other supplier only)",
+          "custom_delivery_rate": "Override delivery rate (optional)"
+        },
+        "data_description": {
+          "supplier": "Look at the supply section of your bill. If it names a community power program or another company, choose the second option.",
+          "custom_supply_rate": "The supply price printed on your bill, in cents per kWh.",
+          "custom_delivery_rate": "Leave blank to use Eversource's published Rate R delivery charges."
+        }
+      }
+    },
+    "error": {
+      "supply_rate_required": "Enter the supply rate from your bill."
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured. Only a single configuration is possible."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "These settings are for residential Rate R, Eversource's standard flat rate.",
+        "data": {
+          "supplier": "Who supplies your electricity?",
+          "custom_supply_rate": "Supply rate (other supplier only)",
+          "custom_delivery_rate": "Override delivery rate (optional)"
+        },
+        "data_description": {
+          "supplier": "Look at the supply section of your bill. If it names a community power program or another company, choose the second option.",
+          "custom_supply_rate": "The supply price printed on your bill, in cents per kWh.",
+          "custom_delivery_rate": "Leave blank to use Eversource's published Rate R delivery charges."
+        }
+      }
+    },
+    "error": {
+      "supply_rate_required": "Enter the supply rate from your bill."
+    }
+  },
+  "selector": {
+    "supplier": {
+      "options": {
+        "eversource": "Eversource (default energy service)",
+        "other": "Community power or another supplier"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total_rate": {
+        "name": "Total rate"
+      },
+      "supply_rate": {
+        "name": "Supply rate"
+      },
+      "delivery_rate": {
+        "name": "Delivery rate"
+      },
+      "customer_charge": {
+        "name": "Customer charge"
+      },
+      "last_website_update": {
+        "name": "Last website update"
+      },
+      "distribution": {
+        "name": "Distribution charge"
+      },
+      "regulatory_reconciliation": {
+        "name": "Regulatory reconciliation adjustment"
+      },
+      "pole_plant": {
+        "name": "Pole plant adjustment"
+      },
+      "transmission": {
+        "name": "Transmission charge"
+      },
+      "stranded_cost": {
+        "name": "Stranded cost recovery charge"
+      },
+      "system_benefits": {
+        "name": "System benefits charge"
+      },
+      "other": {
+        "name": "Other delivery charges"
+      },
+      "delivery_source": {
+        "name": "Delivery rate source",
+        "state": {
+          "eversource_website": "Eversource website",
+          "rate_file": "Rate file",
+          "manual": "Entered manually"
+        }
+      },
+      "supply_source": {
+        "name": "Supply rate source",
+        "state": {
+          "eversource_website": "Eversource website",
+          "rate_file": "Rate file",
+          "manual": "Entered manually"
+        }
+      }
+    }
+  },
+  "issues": {
+    "rates_stale": {
+      "title": "Eversource rates may be out of date",
+      "description": "The {parts} rate has passed a scheduled change date and no newer rate could be read. Energy costs are still being calculated with the last known price.\n\nCheck the [current rates]({url}), then either update `rates.json` in your GitHub repository or enter the rate under **Settings > Devices & services > Eversource NH Electric Rates > Configure**."
+    }
+  }
+}

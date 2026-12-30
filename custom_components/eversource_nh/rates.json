@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-30",
+  "supply": [
+    {"start": "2026-02-01", "end": "2026-07-31", "cents_per_kwh": 11.303},
+    {"start": "2026-08-01", "end": "2027-01-31", "cents_per_kwh": 14.009}
+  ],
+  "delivery": [
+    {
+      "effective": "2026-12-01",
+      "customer_charge": 19.81,
+      "cents_per_kwh": {
+        "distribution": 6.727,
+        "regulatory_reconciliation": 0.296,
+        "pole_plant": -0.005,
+        "transmission": 4.265,
+        "stranded_cost": -0.148,
+        "system_benefits": 0.618
+      }
+    }
+  ]
+}
