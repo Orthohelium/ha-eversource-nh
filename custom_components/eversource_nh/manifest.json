@@ -1,12 +1,12 @@
 {
   "domain": "eversource_nh",
   "name": "Eversource NH Electric Rates",
-  "codeowners": ["@Chedda-Development"],
+  "codeowners": ["@Orthohelium"],
   "config_flow": true,
-  "documentation": "https://github.com/Chedda-Development/ha-eversource-nh",
+  "documentation": "https://github.com/Orthohelium/ha-eversource-nh",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/Chedda-Development/ha-eversource-nh/issues",
+  "issue_tracker": "https://github.com/Orthohelium/ha-eversource-nh/issues",
   "requirements": [],
   "single_config_entry": true,
   "version": "0.1.0"

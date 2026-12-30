@@ -21,7 +21,7 @@ from custom_components.eversource_nh.diagnostics import (
 from .test_rates import SUPPLY, delivery_html
 
 FILE_URL = (
-    "https://raw.githubusercontent.com/Chedda-Development/ha-eversource-nh/HEAD/"
+    "https://raw.githubusercontent.com/Orthohelium/ha-eversource-nh/HEAD/"
     "custom_components/eversource_nh/rates.json"
 )
 TOTAL = "sensor.eversource_nh_total_rate"

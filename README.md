@@ -12,7 +12,7 @@ It does not cover time-of-day rates, other Eversource states, or net-metering cr
 ## Install
 
 1. In HACS, open the three-dot menu and choose **Custom repositories**.
-2. Add `https://github.com/Chedda-Development/ha-eversource-nh` with type **Integration**.
+2. Add `https://github.com/Orthohelium/ha-eversource-nh` with type **Integration**.
 3. Download **Eversource NH Electric Rates** and restart Home Assistant.
 4. Go to **Settings > Devices & services > Add integration** and search for
    **Eversource NH**.
